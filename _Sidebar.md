@@ -1,8 +1,8 @@
 # MASTERPIXELMON
 
-* [**Home**](https://github.com/Winchan1999/masterpixelmon/wiki)
-* [**RULE Team**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
-* [**RULE Thi Đấu**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
+* [**Mở Đầu**](https://github.com/Winchan1999/masterpixelmon/wiki)
+* [**LUẬT TEAM**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
+* [**LUẬT THI ĐẤU**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 
 ### Basics
 * [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
