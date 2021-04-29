@@ -1,6 +1,6 @@
 # MASTERPIXELMON
 
-* [**Mở Đầu**](https://github.com/Winchan1999/masterpixelmon/wiki)
+* [**Mở Đầu**](https://github.com/Winchan1999/masterpixelmon/wiki/M%E1%BB%9F-%C4%90%E1%BA%A7u)
 * [**LUẬT TEAM**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 * [**LUẬT THI ĐẤU**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 
