@@ -8,7 +8,6 @@
 * [**Commands**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
 * [**recipes**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
 * [**Breeds**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Types)
-* [**tutorial**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands)
 
 ### Advanced Usage
 * [**Global Config**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config)
