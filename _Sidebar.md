@@ -4,12 +4,11 @@
 * [**LUẬT TEAM**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 * [**LUẬT THI ĐẤU**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 
-### Basics
-* [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
-* [**Claim Management**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
-* [**Claim Types**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Types)
-* [**Commands**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands)
-* [**Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Permissions)
+### WIKI
+* [**Commands**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
+* [**recipes**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
+* [**Breeds**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Types)
+* [**tutorial**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands)
 
 ### Advanced Usage
 * [**Global Config**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config)
