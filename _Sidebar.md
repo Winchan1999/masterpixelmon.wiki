@@ -1,7 +1,7 @@
 # MASTERPIXELMON
 
 * [**Home**](https://github.com/Winchan1999/masterpixelmon/wiki)
-* [**RULE Team**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/IMPORTANT-Migration-to-4.0.0-)
+* [**RULE Team**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 * [**RULE Thi Đấu**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 
 ### Basics
