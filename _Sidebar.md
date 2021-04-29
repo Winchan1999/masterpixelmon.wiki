@@ -2,7 +2,7 @@
 
 * [**Home**](https://github.com/Winchan1999/masterpixelmon/wiki)
 * [**RULE Team**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/IMPORTANT-Migration-to-4.0.0-)
-* [**RULE Thi Đấu**]
+* [**RULE Thi Đấu**](https://github.com/Winchan1999/masterpixelmon/wiki/LU%E1%BA%ACT-TEAM)
 
 ### Basics
 * [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
