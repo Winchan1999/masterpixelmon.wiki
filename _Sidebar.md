@@ -1,6 +1,6 @@
 # MASTERPIXELMON
 
-* [**Home**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/)
+* [**Home**](https://github.com/Winchan1999/masterpixelmon/wiki)
 * [**:warning: Migration to 4.0.0+**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/IMPORTANT-Migration-to-4.0.0-)
 
 ### Basics
