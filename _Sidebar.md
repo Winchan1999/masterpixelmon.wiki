@@ -17,5 +17,4 @@
 ## Donate quỹ team
 * [**MOMO**](https://github.com/Winchan1999/masterpixelmon/wiki/momo)
 * [**Playerduo**](https://playerduo.com/masterpixelmondn)
-* [**thesieutoc**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Gravestone-mod)
 * [**thesieure**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Gravestone-mod)
